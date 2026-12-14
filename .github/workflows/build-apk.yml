@@ -1,4 +1,3 @@
-
 name: Build ZAI APK
 
 on:
@@ -25,7 +24,7 @@ jobs:
           gradle-version: '8.9'
 
       - name: Extract project
-        run: unzip -q ZAI-Android-Starter.zip -d extracted
+        run: unzip -q ZAI-Android-Starter-Fixed.zip -d extracted
 
       - name: Build APK
         working-directory: extracted/ZAI-Android
